@@ -1,2 +1,7 @@
-# Keyboard_Project
-It is a custom keyboard ig --> Supposed to be 
+# Description
+
+It is a custom keyboard project --> Supposed to be
+
+# Creation
+
+We are going to be using CAD
